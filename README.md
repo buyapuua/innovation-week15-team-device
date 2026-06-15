@@ -62,7 +62,27 @@
 - [x] 已通过 `flutter test`；
 - [x] 已在真实 Android 手机上安装并运行。
 
-> 如果需要把每位组员的 Fork、分支、commit 或 Pull Request 链接作为课堂证据，请在 GitHub 的 Pull requests 页面补充对应 PR，并把链接继续填入本 README。
+### Pull Request 记录
+
+| PR | 组员 | 任务 | 状态 |
+|-----|------|------|------|
+| [#1](https://github.com/JinJinJinyh/innovation-week15-team-device/pull/1) | 陈宇博（组员 D） | 补充证据规则与真机照片说明 | ✅ 已合并 |
+| [#2](https://github.com/JinJinJinyh/innovation-week15-team-device/pull/2) | 林劲泉（组员 C） | 更新真机运行检查项 | ✅ 已合并 |
+| [#3](https://github.com/JinJinJinyh/innovation-week15-team-device/pull/3) | 项目文档 | 提交 GitHub 操作手册等文档 | ✅ 已合并 |
+| [#4](https://github.com/JinJinJinyh/innovation-week15-team-device/pull/4) | 文祺武（组员 A） | 修改小组名称、标题和口号 | ✅ 已合并 |
+| [#5](https://github.com/JinJinJinyh/innovation-week15-team-device/pull/5) | 宋俊豪（组员 E） | 整理项目文档，补充提交清单 | 🔄 待合并 |
+
+### 课堂最终提交对照
+
+对照讲义第14条「课后提交」：
+
+- [x] 1. GitHub 仓库链接：https://github.com/JinJinJinyh/innovation-week15-team-device
+- [x] 2. README 页面截图：见 `images/github-evidence.jpg`
+- [x] 3. PR 列表截图：见 `images/github-evidence.jpg`
+- [x] 4. 真机运行照片：`images/android-real-device.jpg`
+- [x] 5. 主电脑 Flutter SDK 可用 / 手机 PKB110 Android 16 / 已合并组员 A~E 全部任务
+
+> 详细提交清单见 [docs/最终提交清单.md](docs/最终提交清单.md)
 
 ## Android 真机运行记录
 
@@ -144,6 +164,9 @@ flutter devices
 lib/main.dart                         Flutter 应用主页面
 images/android-real-device.jpg         Android 真机运行照片
 images/github-evidence.jpg             GitHub/验收截图材料
+docs/member-d-陈宇博.md                组员 D 工作记录
+docs/member-e-宋俊豪.md                组员 E 工作记录
+docs/最终提交清单.md                    课堂最终提交清单
 android/                               Android 平台工程配置
 ```
 
